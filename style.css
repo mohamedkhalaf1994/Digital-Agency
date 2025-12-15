@@ -1,0 +1,528 @@
+body{
+
+    padding: 0;
+    margin: 0;
+    font-family: sans-serif;
+}
+
+#nav-bar{
+
+
+    position: sticky;
+    top: 0;
+    z-index: 10;
+
+}
+
+#nav-bar img{
+
+    width:100px;
+    padding-left: 30px;
+}
+
+.navbar-nav li{
+
+    padding: 0 10px;
+
+}
+
+.navbar-nav li a {
+
+    float: right;
+    text-align: left;
+}
+
+.navbar-nav li a:hover{
+
+    color: #007bff !important;
+}
+
+.navbar{
+
+    background: #fff !important;
+}
+
+.navbar-toggler{
+
+    border: none !important;
+}
+
+.nav-link{
+    color: #555 !important;
+    font-weight: 600;
+    font-size: 16px;
+}
+
+#headerslider img {
+  height: 80vh;
+  object-fit: cover;
+}
+
+#slider{
+
+    width : 100%;
+
+}
+
+.carousel-caption{
+
+    transform: translateY(-50%);
+    top: 50%;
+    bottom: initial;
+}
+
+.carousel-caption h5{
+    color: #1a0bee;
+    font-weight: bolder;
+    font-size: 24px;
+}
+
+
+/* ----about */
+
+
+#about{
+
+    padding-top: 50px;
+    padding-bottom: 50px;
+    color: #555;
+}
+ #about .btn {
+
+    margin-top: 20px;
+    margin-bottom: 30px;
+
+}
+
+.about-content{
+
+    padding-top: 20px;
+}
+
+
+.skills-bar h5{
+
+    margin-bottom: 6px;
+    margin-top: 20px;
+    font-weight: 600;
+
+}
+
+.progress-bar{
+
+
+    border-radius: 16px;
+}
+
+
+
+/* ------services section */
+
+
+#services{
+
+    background-image: linear-gradient(rgba(0,0,0,0.8), rgba(0,0,0,0.8)), url(https://d33fpuc1cbn215.cloudfront.net/2023/09/our-services.jpg);
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    color: #efefef !important;
+    padding-top: 50px;
+    padding-bottom: 50px;
+
+}
+
+#services h1{
+
+    text-align: center;
+    color: #efefef;
+    padding-bottom: 10px;
+}
+
+#services h1::after{
+
+    content: "";
+    background: #efefef;
+    display: block;
+    height: 3px;
+    width: 170px;
+    margin: 20px auto 5px;
+
+}
+
+.services{
+
+    margin-top: 40px;
+
+}
+
+.icon .fa-solid{
+
+    font-size: 40px;
+    margin: 20px auto;
+    padding: 20px;
+    height: 80px;
+    width: 80px;
+    border: 1px solid #fff;
+    border-radius: 50%;
+
+}
+
+#services p{
+
+    font-size: 14px;
+    margin-top: 20px;
+    color: #ccc;
+}
+
+.services .col-md-3:hover{
+
+    background: #007bff;
+    cursor: pointer;
+    transition: 1s;
+}
+
+#team{
+
+    padding-top: 50px;
+    padding-bottom: 50px;
+    color: #555;
+    
+    
+}
+
+#team h1{
+
+    text-align: center;
+    color: #555;
+    padding-bottom: 10px;
+}
+#team h1::after{
+
+    content: "";
+    background: #007bff;
+     display: block;
+    height: 3px;
+    width: 170px;
+    margin: 20px auto 5px;
+}
+
+
+.profile-pic{
+
+    margin-top: 25px;
+}
+
+.profile-pic .img-box{
+
+    opacity: 1;
+    display: block;
+    position: relative;
+}
+
+.profile-pic .img-box img{
+
+    filter: grayscale(1);
+}
+.profile-pic .img-box img:hover{
+
+    filter: grayscale(0);
+    cursor: pointer;
+}
+
+.profile-pic h2{
+
+    font-size: 22px;
+    font-weight: bold;
+    margin-top: 15px;
+    color: #007bff;
+}
+
+.profile-pic h3{
+
+    font-size: 15px;
+    font-weight: bold;
+    margin-top: 15px;
+}
+
+#team .fa-brands{
+
+   
+    height: 25px;
+    width: 25px;
+    color: #007bff;
+    background: #fff;
+    padding: 4px;
+    border-radius: 50%;
+}
+
+.img-box ul{
+
+    padding: 15px 0;
+    position: absolute;
+    z-index: 2;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    opacity: 0;
+}
+
+.img-box ul li {
+
+    display: inline-block;
+    padding: 5px;
+}
+
+
+.img-box:hover ul{
+
+    opacity: 1;
+}
+
+
+.img-box ul , .img-box ul li{
+
+    transition: 0.5s;
+}
+
+#promo{
+
+    background-image: url(https://tse4.mm.bing.net/th/id/OIP.5oyXnRsOYsKTPOAse_mQJQHaEK?rs=1&pid=ImgDetMain&o=7&rm=3) ;
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    text-align: center;
+    padding: 100px;
+    font-family: sans-serif;
+    font-size: 38px;
+    color: rgb(172, 189, 77);
+}
+
+#price{
+
+    padding: 40px 0;
+    background: #efefef;
+}
+
+.single-price{
+
+
+    margin: 10px auto;
+    display: inline;
+    float: left;
+    width: 100%;
+    background-color: #fff;
+    transition: .5s;
+
+}
+
+.single-price:hover{
+
+    box-shadow: 0 2px 20px #333;
+}
+
+.price-head{
+
+    background-color: #2196f3;
+    display: inline;
+    float: left;
+    padding: 10px 5px;
+    text-align: center;
+    width: 100%;
+}
+
+.price-head h2{
+    color: #fff;
+    font-size: 30px;
+    font-weight: bold;
+    margin-bottom: 5px;
+    padding: 5px;
+    text-transform: uppercase;
+}
+
+.price-head p {
+
+    font-size: 25px;
+    color: #ccc;
+    font-weight: bold;
+    line-height: 30px;
+}
+
+#price span{
+
+    font-size: 15px;
+
+}
+
+.price-content{
+
+    display: inline;
+    float: left;
+    width: 100%;
+    padding: 0 15px;
+}
+
+.price-content ul li{
+
+    border-bottom: 1px solid #333;
+    list-style: none;
+    padding: 15px;
+
+}
+
+ul li:last-child{
+
+    border: none;
+}
+
+.price-content .fa-solid{
+
+    color: green;
+    margin-right: 10px;
+    font-size: 20px;
+
+}
+
+.price-button{
+
+    display: inline;
+    float: left;
+    padding: 15px 15px 30px;
+    text-align: center;
+    width: 100%;
+}
+
+.btn-outline-primary{
+
+    background-color: #2196f3;
+    display: inline-block;
+    font-size: 18px;
+    padding: 15px 50px;
+    transition: .5s;
+   
+}
+
+#testimonials{
+
+    padding-top: 50px;
+    padding-bottom: 50px;
+}
+
+
+    /* -----testimonials----- */
+
+#testimonials .row{
+
+    margin-top: 30px;
+
+}
+
+#testimonials .row .col-md-3{
+
+    margin: 40px auto;
+}
+
+#testimonials h1{
+
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+#testimonials p{
+
+    color: #000;
+    font-size: 18px;
+}
+.profile{
+
+    padding: 70px 10px 10px;
+    background-color: #efefef;
+}
+
+.profile img{
+
+   
+    border: 10px solid #fff;
+}
+
+.user{
+
+    width: 120px;
+  height: 120px;
+  object-fit: cover;
+  border-radius: 50%;
+  margin-bottom: 15px;
+   
+}
+
+.profile h3{
+
+    font-size: 20px;
+    margin-top: 15px;
+    color: #007bff;
+}
+
+#testimonials span{
+
+    font-size: 12px;
+    color: #333;
+}
+
+blockquote{
+
+    font-size: 16px;
+    line-height: 30px;
+}
+
+
+
+blockquote::before{
+
+    content: "\201C";
+    font-size: 50px;
+    color: #007bff;
+    position: relative;
+    line-height: 20px;
+    bottom: -15px;
+    right: 5px;
+}
+
+
+.profile blockquote::after {
+  content: "\201D";
+  font-size: 50px;
+    color: #007bff;
+    position: relative;
+    line-height: 10px;
+    bottom: -15px;
+    right: 5px;
+}
+
+.profile{
+
+    box-shadow: 0 15px 5px rgba(0,0,0,0.8);
+    cursor: pointer;
+    transition: 0.5;
+}
+
+#contact{
+    padding-top: 50px;
+    padding-bottom: 50px;
+    background: linear-gradient(rgba(0,0,0,0.8), rgba(0,0,0,0.8)),
+                url(https://images.unsplash.com/photo-1523206489230-c012c64b2b48?q=80&w=687&auto=format&fit=crop);
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    color: #fff;
+}
+
+
+#contact h1{
+    font-weight: bold;
+    margin-bottom: 25px;
+}
+
+#contact p{
+
+    margin-bottom: 50px;
+    font-size: 18px;
+}
